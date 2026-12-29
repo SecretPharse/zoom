@@ -7,7 +7,11 @@ function App() {
   const video = useRef(null);
 
   async function startVideo() {
-    
+    try {
+
+    } catch (error) {
+      console.error(error);
+    }
   }
 
   return (
