@@ -20,13 +20,19 @@ function App() {
     }
   }
 
+  function endVideo() {
+    video.current.srcObject.getTracks().forEach((e) => {
+      e.stop();
+    });
+  }
+
   return (
     <div className="container">
       <div className="video-card">
         <video ref={video} autoPlay playsInline></video>
       </div>
       <div className="bottom">
-        <button className="btn-video" onClick={startVideo}>
+        <button className="btn-video" onClick={!start ? startVideo : endVideo}>
           {!start ? "Mulai" : "Matikan"}
         </button>
       </div>
