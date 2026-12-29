@@ -9,15 +9,6 @@
   gap: 1rem;
 }
 
-.container .logo {
-  position: absolute;
-  left: 3rem;
-  color: #FFFFFF;
-  font-size: 2rem;
-  font-family: sans-serif;
-  font-weight: 550;
-}
-
 .container .video-card {
   aspect-ratio: 16 / 9;
   background-color: #000000;
