@@ -8,7 +8,13 @@ function App() {
 
   async function startVideo() {
     try {
+      const stream = await navigator.mediaDevices.getUserMedia({
+        video: true,
+        audio: true,
+      });
 
+      video.current.srcObject = stream;
+      setStart(!start);
     } catch (error) {
       console.error(error);
     }
@@ -20,7 +26,7 @@ function App() {
         <video ref={video} autoPlay playsInline></video>
       </div>
       <div className="bottom">
-        <button className="btn-video" onClick={() => setStart(!start)}>
+        <button className="btn-video" onClick={startVideo}>
           {!start ? "Mulai" : "Matikan"}
         </button>
       </div>
