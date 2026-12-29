@@ -30,6 +30,7 @@ function App() {
 
   return (
     <div className="container">
+      <p className="logo">Zoom</p>
       <div className="video-card">
         <video ref={video} autoPlay playsInline></video>
       </div>
