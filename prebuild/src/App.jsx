@@ -24,6 +24,8 @@ function App() {
     video.current.srcObject.getTracks().forEach((e) => {
       e.stop();
     });
+
+    setStart(!start);
   }
 
   return (
